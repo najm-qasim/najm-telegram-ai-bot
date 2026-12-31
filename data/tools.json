@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Runway",
+    "name_ar": "رانواي",
+    "category": "video",
+    "description_ar": "إنشاء فيديوهات سينمائية من النصوص والصور وتحريك المشاهد والشخصيات",
+    "url": "https://runwayml.com"
+  },
+  {
+    "name": "Google Veo",
+    "name_ar": "جوجل فيو",
+    "category": "video",
+    "description_ar": "توليد فيديوهات واقعية من الأوصاف والصور مع إمكانيات الصوت والمؤثرات",
+    "url": "https://deepmind.google/models/veo/"
+  },
+  {
+    "name": "Kling AI",
+    "name_ar": "كلينج",
+    "category": "video",
+    "description_ar": "تحويل الصور والنصوص إلى فيديوهات واقعية بحركة طبيعية",
+    "url": "https://klingai.com"
+  },
+  {
+    "name": "Luma AI",
+    "name_ar": "لوما",
+    "category": "video",
+    "description_ar": "إنشاء مقاطع من النصوص والصور وتحويل الأفكار إلى مشاهد متحركة",
+    "url": "https://lumalabs.ai"
+  },
+  {
+    "name": "Pika",
+    "name_ar": "بيكا",
+    "category": "video",
+    "description_ar": "تحريك الصور وإنشاء مقاطع إبداعية بتأثيرات بصرية",
+    "url": "https://pika.art"
+  },
+  {
+    "name": "Adobe Firefly",
+    "name_ar": "أدوبي فايرفلاي",
+    "category": "video",
+    "description_ar": "توليد مقاطع من النصوص والصور بأدوات للمصممين وصناع المحتوى",
+    "url": "https://firefly.adobe.com"
+  },
+  {
+    "name": "Hailuo AI",
+    "name_ar": "هايلو",
+    "category": "video",
+    "description_ar": "إنشاء فيديوهات واقعية من وصف نصي أو صورة",
+    "url": "https://hailuoai.video"
+  },
+  {
+    "name": "PixVerse",
+    "name_ar": "بيكس فيرس",
+    "category": "video",
+    "description_ar": "تحويل النصوص والصور إلى فيديوهات متحركة بأنماط متنوعة",
+    "url": "https://pixverse.ai"
+  },
+  {
+    "name": "Vidu AI",
+    "name_ar": "فيدو",
+    "category": "video",
+    "description_ar": "إنشاء فيديوهات مع صور مرجعية للحفاظ على مظهر الشخصيات",
+    "url": "https://www.vidu.com"
+  },
+  {
+    "name": "Dreamina",
+    "name_ar": "دريمينا",
+    "category": "video",
+    "description_ar": "إنشاء صور وفيديوهات وتحويل الأفكار والصور إلى محتوى مرئي",
+    "url": "https://dreamina.capcut.com"
+  },
+  {
+    "name": "Higgsfield AI",
+    "name_ar": "هيغزفيلد",
+    "category": "video",
+    "description_ar": "مشاهد سينمائية بحركات كاميرا وزوايا تصوير احترافية",
+    "url": "https://higgsfield.ai"
+  },
+  {
+    "name": "LTX Studio",
+    "name_ar": "إل تي إكس ستوديو",
+    "category": "video",
+    "description_ar": "تحويل الأفكار والسيناريوهات إلى مشاهد متسلسلة",
+    "url": "https://ltx.studio"
+  },
+  {
+    "name": "HeyGen",
+    "name_ar": "هاي جين",
+    "category": "avatar",
+    "description_ar": "شخصيات افتراضية واقعية تتحدث وتحويل النص إلى فيديو بلغات متعددة",
+    "url": "https://www.heygen.com"
+  },
+  {
+    "name": "Synthesia",
+    "name_ar": "سينثيزيا",
+    "category": "avatar",
+    "description_ar": "فيديوهات تعليمية واحترافية بمقدمين افتراضيين",
+    "url": "https://www.synthesia.io"
+  },
+  {
+    "name": "Fliki",
+    "name_ar": "فليكي",
+    "category": "avatar",
+    "description_ar": "تحويل النصوص والسكريبتات إلى فيديوهات بأصوات ومشاهد",
+    "url": "https://fliki.ai"
+  },
+  {
+    "name": "Pictory",
+    "name_ar": "بيكتوري",
+    "category": "avatar",
+    "description_ar": "تحويل المقالات والنصوص إلى فيديوهات بتعليق صوتي",
+    "url": "https://pictory.ai"
+  },
+  {
+    "name": "Lumen5",
+    "name_ar": "لومن فايف",
+    "category": "avatar",
+    "description_ar": "إنشاء فيديوهات تسويقية وتوضيحية من المقالات والنصوص",
+    "url": "https://lumen5.com"
+  },
+  {
+    "name": "Colossyan",
+    "name_ar": "كولوسيان",
+    "category": "avatar",
+    "description_ar": "فيديوهات تدريبية وتعليمية بشخصيات افتراضية",
+    "url": "https://www.colossyan.com"
+  },
+  {
+    "name": "InVideo AI",
+    "name_ar": "إن فيديو",
+    "category": "avatar",
+    "description_ar": "إنشاء فيديو متكامل من وصف نصي مع مشاهد وتعليق وموسيقى",
+    "url": "https://invideo.io"
+  },
+  {
+    "name": "D-ID",
+    "name_ar": "دي آي دي",
+    "category": "avatar",
+    "description_ar": "تحويل الصور الثابتة إلى شخصيات متحركة تتحدث",
+    "url": "https://www.d-id.com"
+  },
+  {
+    "name": "ChatGPT",
+    "name_ar": "شات جي بي تي",
+    "category": "chat",
+    "description_ar": "نموذج ذكاء اصطناعي أمريكي للمحادثة والكتابة والمساعدة",
+    "url": "https://chatgpt.com"
+  },
+  {
+    "name": "Claude",
+    "name_ar": "كلود",
+    "category": "chat",
+    "description_ar": "نموذج ذكاء اصطناعي أمريكي للمحادثة والكتابة والتحليل",
+    "url": "https://claude.ai"
+  },
+  {
+    "name": "Gemini",
+    "name_ar": "جيميناي",
+    "category": "chat",
+    "description_ar": "نموذج ذكاء اصطناعي أمريكي من Google (جوجل) للمحادثة والمساعدة",
+    "url": "https://gemini.google.com"
+  },
+  {
+    "name": "Grok",
+    "name_ar": "غروك",
+    "category": "chat",
+    "description_ar": "نموذج ذكاء اصطناعي أمريكي للمحادثة والمساعدة",
+    "url": "https://grok.com"
+  },
+  {
+    "name": "Muse",
+    "name_ar": "ميوز",
+    "category": "chat",
+    "description_ar": "نموذج ذكاء اصطناعي أمريكي من Meta (ميتا) للمحادثة والمساعدة",
+    "url": "https://ai.meta.com/muse/"
+  },
+  {
+    "name": "Dots",
+    "name_ar": "دوتس",
+    "category": "chat",
+    "description_ar": "من قائمة النماذج الأمريكية التي شاركها نجم مع متابعيه",
+    "url": "https://chatgpt.com/dots"
+  },
+  {
+    "name": "DeepSeek",
+    "name_ar": "ديب سيك",
+    "category": "chat",
+    "description_ar": "نموذج ذكاء اصطناعي صيني للمحادثة والمساعدة",
+    "url": "https://chat.deepseek.com"
+  },
+  {
+    "name": "Qwen",
+    "name_ar": "كوين",
+    "category": "chat",
+    "description_ar": "نموذج ذكاء اصطناعي صيني للمحادثة والمساعدة",
+    "url": "https://chat.qwen.ai"
+  },
+  {
+    "name": "Kimi",
+    "name_ar": "كيمي",
+    "category": "chat",
+    "description_ar": "نموذج ذكاء اصطناعي صيني للمحادثة والمساعدة",
+    "url": "https://www.kimi.com"
+  }
+]
