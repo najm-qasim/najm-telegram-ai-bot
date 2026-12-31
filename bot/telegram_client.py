@@ -51,6 +51,16 @@ class TelegramClient:
         try:
             with urllib.request.urlopen(request, timeout=self.timeout) as response:
                 data = json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            description = ""
+            try:
+                payload = json.loads(exc.read().decode("utf-8"))
+                description = str(payload.get("description", ""))
+            except Exception:
+                pass
+            detail = f": {description}" if description else ""
+            raise TelegramError(
+                f"Telegram {method} HTTP {exc.code}{detail}") from exc
         except (urllib.error.URLError, TimeoutError) as exc:
             raise TelegramError(f"Telegram network error on {method}") from exc
         if not data.get("ok"):
@@ -58,6 +68,12 @@ class TelegramClient:
                 f"Telegram {method} failed: {data.get('description', 'unknown')}"
             )
         return data.get("result", {})
+
+    def prepare_polling(self) -> dict:
+        """Verify the token and clear any webhook so polling can receive."""
+        me = self._call("getMe")
+        self._call("deleteWebhook", {"drop_pending_updates": False})
+        return me if isinstance(me, dict) else {}
 
     def get_updates(self, offset: int | None, poll_timeout: int = 25) -> list[dict]:
         payload: dict = {

@@ -127,6 +127,11 @@ def main() -> int:
         config.text_model, config.vision_model, config.channel_username,
         config.free_uses_before_gate, config.daily_limit,
     )
+    try:
+        me = telegram.prepare_polling()
+        log.info("Telegram polling ready for @%s", me.get("username", "unknown"))
+    except TelegramError as exc:
+        log.error("Telegram startup check failed: %s", exc)
     offset: int | None = None
     while True:
         try:
