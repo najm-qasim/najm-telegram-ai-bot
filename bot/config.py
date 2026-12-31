@@ -23,8 +23,8 @@ class Config:
     telegram_token: str = ""
     nvidia_api_key: str = ""
     nvidia_base_url: str = "https://integrate.api.nvidia.com/v1"
-    text_model: str = "z-ai/glm-5.3-flash"
-    vision_model: str = "z-ai/glm-5.3-flash"
+    text_model: str = "minimaxai/minimax-m3.1-flash"
+    vision_model: str = "minimaxai/minimax-m3.1-flash"
     channel_username: str = "nagm177ab"
     channel_url: str = "https://t.me/nagm177ab"
     directory_url: str = "https://najm-qasim.github.io/najm-ai-tools-directory/"
@@ -46,10 +46,10 @@ class Config:
                 "NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1"
             ).strip().rstrip("/"),
             text_model=os.getenv(
-                "NVIDIA_TEXT_MODEL", "z-ai/glm-5.3-flash"
+                "NVIDIA_TEXT_MODEL", "minimaxai/minimax-m3.1-flash"
             ).strip(),
             vision_model=os.getenv(
-                "NVIDIA_VISION_MODEL", "z-ai/glm-5.3-flash"
+                "NVIDIA_VISION_MODEL", "minimaxai/minimax-m3.1-flash"
             ).strip(),
             channel_username=os.getenv("CHANNEL_USERNAME", "nagm177ab").strip().lstrip("@"),
             channel_url=os.getenv("CHANNEL_URL", "https://t.me/nagm177ab").strip(),

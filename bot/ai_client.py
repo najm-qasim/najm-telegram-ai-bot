@@ -5,6 +5,16 @@ import base64
 import json
 import urllib.error
 import urllib.request
+import logging
+
+log = logging.getLogger(__name__)
+
+FALLBACK_MODELS = [
+    "minimaxai/minimax-m3.1-flash",
+    "z-ai/glm-5.3-flash",
+    "moonshotai/kimi-k3.1-pro",
+    "nvidia/nemotron-3.5-lightning-30b-a3b",
+]
 
 SYSTEM_PROMPT = (
     "أنت مساعد ذكاء اصطناعي عربي ودود داخل بوت Telegram لقناة نجم حنيش التقنية. "
@@ -37,7 +47,7 @@ class NvidiaClient:
         self.vision_model = vision_model
         self.timeout = timeout
 
-    def _post(self, payload: dict) -> str:
+    def _post_once(self, payload: dict) -> str:
         request = urllib.request.Request(
             f"{self.base_url}/chat/completions",
             data=json.dumps(payload).encode("utf-8"),
@@ -49,7 +59,7 @@ class NvidiaClient:
             method="POST",
         )
         try:
-            with urllib.request.urlopen(request, timeout=self.timeout) as response:
+            with urllib.request.urlopen(request, timeout=min(self.timeout, 35)) as response:
                 data = json.loads(response.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
             if exc.code in (401, 403):
@@ -71,6 +81,24 @@ class NvidiaClient:
         if not content:
             raise AIError("جاء رد فارغ من خدمة الذكاء الاصطناعي، حاول مرة أخرى.")
         return content
+
+    def _post(self, payload: dict) -> str:
+        models = []
+        for model in [payload.get("model", "")] + FALLBACK_MODELS:
+            if model and model not in models:
+                models.append(model)
+        last_error = None
+        for model in models:
+            attempt = dict(payload)
+            attempt["model"] = model
+            try:
+                result = self._post_once(attempt)
+                log.info("AI model succeeded: %s", model)
+                return result
+            except AIError as exc:
+                last_error = exc
+                log.warning("AI model failed: %s (%s)", model, exc)
+        raise last_error or AIError("تعذّر الاتصال بخدمة الذكاء الاصطناعي، حاول مرة أخرى.")
 
     def chat(self, history: list[dict], user_text: str, mode: str = "chat") -> str:
         instruction = MODE_INSTRUCTIONS.get(mode, "")
